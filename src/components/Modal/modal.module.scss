@@ -1,0 +1,61 @@
+.modalContainer {
+  width: 100%;
+  max-width: 100%;
+}
+
+.modalHead {
+  position: relative;
+  padding: 20px 30px;
+  box-shadow: 0 10px 20px 0 rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.modalBody {
+  padding: 20px 30px;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.modalFoot {
+  padding: 20px 15px;
+  border-top: 1px solid #f0f0f0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #000000;
+}
+
+.close {
+  background-color: #f0f0f0 !important;
+  position: absolute;
+  width: 35px;
+  height: 35px;
+  top: 15px;
+  right: 15px;
+  border-radius: 50%;
+  padding: 6px;
+  color: #161616 !important;
+  display: flex;
+  margin-left: auto;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background-color: #e0e0e0 !important;
+    transform: scale(1.05);
+  }
+
+  span {
+    font-size: 20px;
+    color: #161616;
+  }
+}
